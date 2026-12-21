@@ -1,9 +1,10 @@
-Hello World!
+## Hello World!
 
-This is my first trial at using git and GitHub.
+I am using this repository to practice using Git, GitHub, and VS Code.
 
-ERROR 418
+### Sub-Projects:
+- Driving Age Checker.py
 
-Update One: Now that the intial connection worked, time to practice the workflow.
-
-Update Two: Good it worked from the terminal. Now time to try with VSCode.
+### Future Ideas for Implementation:
+There are several areas for improvement in both the utilisation of tools and the writing of code.
+- Add a simple GUI to the Driving Age Checker program.
