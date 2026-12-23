@@ -3,16 +3,13 @@ import tkinter as tk
 ## Basic GUI setup
 window = tk.Tk()
 window.config(bg="#08619b")
+window.label = tk.Label(window, text="Driving Age Checker", font=40)
 window.bind("<Return>", lambda event: check_age())
 window.bind("<Escape>", lambda event: window.destroy())
 
 label = tk.Label(window, text="Driving Age Checker", font=35,
                  bg="#08619b",fg="white")
 label.pack(side="left", anchor="nw")
-
-button = tk.Button(window, text="X", bg="red", fg="white",
-                   command=window.destroy)
-button.pack(side="right", anchor="ne")
 
 text = tk.Label(window, text="Please enter your age:", font=20,
                 bg="#08619b", fg="white")
