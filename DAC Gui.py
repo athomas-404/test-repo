@@ -58,6 +58,6 @@ def clear_fields():
 
 clear = tk.Button(window, text="Clear", bg="#08619b",
                   fg="white", command=clear_fields)
-clear.place(relx=0.5, rely=0.8, anchor="center")
+clear.place(relx=0.8, rely=0.5, anchor="center")
 
 window.mainloop()
